@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tasks | Nexora</title>
+
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body data-page="tasks">
+
+    <header id="site-header"></header>
+
+    <main class="container workspace">
+
+        <div class="page-heading">
+
+            <div>
+                <span class="section-label">WORK MANAGEMENT</span>
+                <h1>Task Board</h1>
+                <p>Organise priorities and move work forward.</p>
+            </div>
+
+            <button class="btn primary" id="add-task">
+                + New Task
+            </button>
+
+        </div>
+
+        <!-- Filters -->
+        <div class="filter-bar">
+
+            <div class="search-field">
+                <span>⌕</span>
+                <input type="search"
+                    id="task-search"
+                    placeholder="Search tasks..."
+                    aria-label="Search tasks">
+            </div>
+
+            <select id="task-project-filter"
+                aria-label="Filter tasks by project">
+                <option value="all">All Projects</option>
+            </select>
+
+            <select id="task-priority-filter"
+                aria-label="Filter tasks by priority">
+                <option value="all">All Priorities</option>
+                <option value="High">High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+            </select>
+
+        </div>
+
+        <div class="info-banner">
+            <span>ⓘ</span>
+            Drag tasks between columns or use the status dropdown
+            to update their progress.
+        </div>
+
+        <!-- Kanban Board -->
+        <div class="kanban-board">
+
+            <section class="kanban-column" data-status="todo">
+
+                <div class="column-heading">
+
+                    <div>
+                        <span class="legend-dot todo-dot"></span>
+                        <h2>To Do</h2>
+                    </div>
+
+                    <span class="count-badge" id="count-todo">0</span>
+
+                </div>
+
+                <div class="task-list" id="tasks-todo"></div>
+
+            </section>
+
+            <section class="kanban-column" data-status="progress">
+
+                <div class="column-heading">
+
+                    <div>
+                        <span class="legend-dot progress-dot"></span>
+                        <h2>In Progress</h2>
+                    </div>
+
+                    <span class="count-badge" id="count-progress">0</span>
+
+                </div>
+
+                <div class="task-list" id="tasks-progress"></div>
+
+            </section>
+
+            <section class="kanban-column" data-status="done">
+
+                <div class="column-heading">
+
+                    <div>
+                        <span class="legend-dot done-dot"></span>
+                        <h2>Completed</h2>
+                    </div>
+
+                    <span class="count-badge" id="count-done">0</span>
+
+                </div>
+
+                <div class="task-list" id="tasks-done"></div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- Task Creation Dialog -->
+    <dialog class="modal" id="task-dialog">
+
+        <div class="modal-header">
+
+            <div>
+                <h2>Create a Task</h2>
+                <p>Turn your plans into actionable steps.</p>
+            </div>
+
+            <button type="button"
+                class="icon-btn"
+                data-close-dialog="task-dialog"
+                aria-label="Close">
+                ×
+            </button>
+
+        </div>
+
+        <form id="task-form">
+
+            <div class="form-group">
+                <label for="task-title">Task Title</label>
+                <input type="text"
+                    id="task-title"
+                    placeholder="e.g. Design navigation bar"
+                    minlength="2"
+                    maxlength="80"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="task-description">Description</label>
+                <textarea id="task-description"
+                    rows="3"
+                    maxlength="250"
+                    placeholder="Add task details..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="task-project">Associated Project</label>
+                <select id="task-project" required></select>
+            </div>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="task-priority">Priority</label>
+
+                    <select id="task-priority" required>
+                        <option value="Low">Low</option>
+                        <option value="Medium" selected>Medium</option>
+                        <option value="High">High</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="task-deadline">Due Date</label>
+                    <input type="date" id="task-deadline" required>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="task-status">Status</label>
+
+                <select id="task-status">
+                    <option value="todo">To Do</option>
+                    <option value="progress">In Progress</option>
+                    <option value="done">Completed</option>
+                </select>
+            </div>
+
+            <div class="modal-actions">
+
+                <button type="button"
+                    class="btn secondary"
+                    data-close-dialog="task-dialog">
+                    Cancel
+                </button>
+
+                <button type="submit" class="btn primary">
+                    Create Task
+                </button>
+
+            </div>
+
+        </form>
+
+    </dialog>
+
+    <footer id="site-footer"></footer>
+
+</body>
+</html>

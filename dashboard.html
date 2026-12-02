@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | Nexora</title>
+
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body data-page="dashboard">
+
+    <header id="site-header"></header>
+
+    <main class="container workspace">
+
+        <div class="page-heading">
+
+            <div>
+                <span class="section-label">WORKSPACE OVERVIEW</span>
+
+                <h1 id="greeting">Welcome back.</h1>
+
+                <p>
+                    Here's what's happening across your workspace.
+                </p>
+            </div>
+
+            <div class="date-display" id="current-date"></div>
+
+        </div>
+
+        <!-- Statistics Cards -->
+        <div class="metrics-grid">
+
+            <article class="metric-card reveal">
+                <div class="metric-top">
+                    <span>Total Projects</span>
+                    <div class="mini-icon blue">▦</div>
+                </div>
+                <strong id="total-projects">0</strong>
+                <small>Projects in your workspace</small>
+            </article>
+
+            <article class="metric-card reveal">
+                <div class="metric-top">
+                    <span>Active Tasks</span>
+                    <div class="mini-icon purple">◷</div>
+                </div>
+                <strong id="active-tasks">0</strong>
+                <small>Tasks awaiting completion</small>
+            </article>
+
+            <article class="metric-card reveal">
+                <div class="metric-top">
+                    <span>Completed Tasks</span>
+                    <div class="mini-icon green">✓</div>
+                </div>
+                <strong id="completed-tasks">0</strong>
+                <small>Successfully completed</small>
+            </article>
+
+            <article class="metric-card reveal">
+                <div class="metric-top">
+                    <span>Overdue Tasks</span>
+                    <div class="mini-icon orange">!</div>
+                </div>
+                <strong id="overdue-tasks">0</strong>
+                <small>Require your attention</small>
+            </article>
+
+        </div>
+
+        <!-- Dashboard Analytics -->
+        <div class="dashboard-grid">
+
+            <section class="panel reveal">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>Task Overview</h2>
+                        <p>Your current task distribution.</p>
+                    </div>
+                    <span class="pill">Live data</span>
+                </div>
+
+                <div class="chart-layout">
+
+                    <div class="donut-chart" id="task-chart">
+
+                        <div class="donut-inner">
+                            <strong id="completion-rate">0%</strong>
+                            <small>Completed</small>
+                        </div>
+
+                    </div>
+
+                    <div class="chart-legend">
+
+                        <div>
+                            <span class="legend-dot todo-dot"></span>
+                            To Do
+                            <strong id="todo-count">0</strong>
+                        </div>
+
+                        <div>
+                            <span class="legend-dot progress-dot"></span>
+                            In Progress
+                            <strong id="progress-count">0</strong>
+                        </div>
+
+                        <div>
+                            <span class="legend-dot done-dot"></span>
+                            Completed
+                            <strong id="done-count">0</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="panel reveal">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>Project Progress</h2>
+                        <p>Completion across your projects.</p>
+                    </div>
+                </div>
+
+                <div id="project-progress-list"
+                    class="project-progress-list">
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- Recent Tasks -->
+        <section class="panel reveal">
+
+            <div class="panel-heading">
+
+                <div>
+                    <h2>Recent Tasks</h2>
+                    <p>Latest additions to your workspace.</p>
+                </div>
+
+                <a href="tasks.html" class="btn secondary small">
+                    View All →
+                </a>
+
+            </div>
+
+            <div class="table-wrapper">
+
+                <table class="data-table">
+
+                    <thead>
+                        <tr>
+                            <th>Task</th>
+                            <th>Project</th>
+                            <th>Priority</th>
+                            <th>Due Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="recent-tasks"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Quick Actions -->
+        <section class="quick-actions reveal">
+
+            <div>
+                <h2>Ready to make progress?</h2>
+                <p>Create something new or organise your existing work.</p>
+            </div>
+
+            <div class="button-group">
+                <a href="projects.html" class="btn primary">
+                    Manage Projects →
+                </a>
+                <a href="tasks.html" class="btn secondary">
+                    View Tasks
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer id="site-footer"></footer>
+
+</body>
+</html>

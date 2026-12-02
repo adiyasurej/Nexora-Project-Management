@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Nexora</title>
+
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body data-page="contact">
+
+    <header id="site-header"></header>
+
+    <main>
+
+        <section class="inner-hero">
+
+            <div class="container reveal">
+
+                <span class="eyebrow">GET IN TOUCH</span>
+
+                <h1>
+                    Great conversations.
+                    <span class="gradient-text">Better ideas.</span>
+                </h1>
+
+                <p>
+                    Have a question, suggestion or feedback?
+                    We'd love to hear your thoughts.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="section">
+
+            <div class="container contact-grid">
+
+                <div class="contact-info reveal">
+
+                    <span class="section-label">LET'S CONNECT</span>
+
+                    <h2>How can we help?</h2>
+
+                    <p class="muted">
+                        Share your feedback and help us improve the
+                        Nexora workspace experience.
+                    </p>
+
+                    <article class="contact-item">
+
+                        <div class="mini-icon blue">✉</div>
+
+                        <div>
+                            <h3>General Enquiries</h3>
+                            <p>Questions about the Nexora platform.</p>
+                        </div>
+
+                    </article>
+
+                    <article class="contact-item">
+
+                        <div class="mini-icon purple">◎</div>
+
+                        <div>
+                            <h3>Product Feedback</h3>
+                            <p>Share ideas and feature suggestions.</p>
+                        </div>
+
+                    </article>
+
+                    <article class="contact-item">
+
+                        <div class="mini-icon green">?</div>
+
+                        <div>
+                            <h3>Technical Support</h3>
+                            <p>Report issues or request assistance.</p>
+                        </div>
+
+                    </article>
+
+                    <div class="info-banner">
+                        This is a frontend demonstration. Feedback
+                        is stored locally and is not sent to a server.
+                    </div>
+
+                </div>
+
+                <form class="panel reveal" id="contact-form">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Send Feedback</h2>
+                            <p>Complete the form below.</p>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="contact-name">Full Name</label>
+                            <input type="text"
+                                id="contact-name"
+                                minlength="2"
+                                maxlength="100"
+                                autocomplete="name"
+                                placeholder="Your name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email">Email Address</label>
+                            <input type="email"
+                                id="contact-email"
+                                maxlength="150"
+                                autocomplete="email"
+                                placeholder="you@example.com"
+                                required>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-subject">Subject</label>
+
+                        <select id="contact-subject" required>
+                            <option value="">Select a subject</option>
+                            <option>General Enquiry</option>
+                            <option>Product Feedback</option>
+                            <option>Technical Support</option>
+                            <option>Feature Request</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-message">Message</label>
+
+                        <textarea id="contact-message"
+                            rows="6"
+                            minlength="10"
+                            maxlength="1000"
+                            placeholder="Tell us what's on your mind..."
+                            required></textarea>
+
+                        <small id="character-count">
+                            0 / 1000 characters
+                        </small>
+                    </div>
+
+                    <button type="submit" class="btn primary full-width">
+                        Submit Feedback →
+                    </button>
+
+                    <p id="contact-status"
+                        class="form-status"
+                        aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <section class="section alternate">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">FAQ</span>
+                    <h2>Frequently asked questions.</h2>
+                </div>
+
+                <div class="faq-list">
+
+                    <details>
+                        <summary>What is Nexora?</summary>
+                        <p>
+                            Nexora is a frontend project management
+                            website that helps you organise projects,
+                            manage tasks and monitor progress.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Do I need to create an account?</summary>
+                        <p>
+                            No. This demonstration works directly
+                            in your browser without account creation.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Where is my data stored?</summary>
+                        <p>
+                            Project and task information is stored
+                            using LocalStorage in your current browser.
+                            It is not synchronised between devices.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Can I use Nexora on mobile?</summary>
+                        <p>
+                            Yes. Nexora uses responsive layouts.
+                            You can update task statuses using the
+                            dropdown menus on mobile devices.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Does Nexora require a backend?</summary>
+                        <p>
+                            No. This internship project is built
+                            entirely with HTML, CSS and JavaScript.
+                        </p>
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer id="site-footer"></footer>
+
+</body>
+</html>

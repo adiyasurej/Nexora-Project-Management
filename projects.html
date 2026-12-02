@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projects | Nexora</title>
+
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body data-page="projects">
+
+    <header id="site-header"></header>
+
+    <main class="container workspace">
+
+        <div class="page-heading">
+
+            <div>
+                <span class="section-label">YOUR WORKSPACE</span>
+                <h1>Projects</h1>
+                <p>Plan, organise and manage your important work.</p>
+            </div>
+
+            <button class="btn primary" id="add-project">
+                + New Project
+            </button>
+
+        </div>
+
+        <!-- Search and Filter -->
+        <div class="filter-bar">
+
+            <div class="search-field">
+                <span>⌕</span>
+                <input type="search"
+                    id="project-search"
+                    placeholder="Search projects..."
+                    aria-label="Search projects">
+            </div>
+
+            <select id="project-filter" aria-label="Filter projects">
+                <option value="all">All Projects</option>
+                <option value="active">In Progress</option>
+                <option value="completed">Completed</option>
+                <option value="pending">Not Started</option>
+            </select>
+
+        </div>
+
+        <p class="result-count" id="project-count"></p>
+
+        <!-- Dynamic Project Cards -->
+        <div class="project-grid" id="project-list"></div>
+
+    </main>
+
+    <!-- Project Creation Modal -->
+    <dialog class="modal" id="project-dialog">
+
+        <div class="modal-header">
+
+            <div>
+                <h2>Create a Project</h2>
+                <p>Give your next big idea a place to grow.</p>
+            </div>
+
+            <button type="button"
+                class="icon-btn"
+                data-close-dialog="project-dialog"
+                aria-label="Close">
+                ×
+            </button>
+
+        </div>
+
+        <form id="project-form">
+
+            <div class="form-group">
+                <label for="project-name">Project Name</label>
+                <input type="text"
+                    id="project-name"
+                    placeholder="e.g. Website Redesign"
+                    minlength="2"
+                    maxlength="70"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="project-description">Description</label>
+                <textarea id="project-description"
+                    placeholder="Describe your project objectives..."
+                    rows="4"
+                    maxlength="300"
+                    required></textarea>
+            </div>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="project-deadline">Deadline</label>
+                    <input type="date"
+                        id="project-deadline"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="project-category">Category</label>
+                    <select id="project-category" required>
+                        <option value="Development">Development</option>
+                        <option value="Design">Design</option>
+                        <option value="Marketing">Marketing</option>
+                        <option value="Research">Research</option>
+                        <option value="Personal">Personal</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="modal-actions">
+
+                <button type="button"
+                    class="btn secondary"
+                    data-close-dialog="project-dialog">
+                    Cancel
+                </button>
+
+                <button type="submit" class="btn primary">
+                    Create Project
+                </button>
+
+            </div>
+
+        </form>
+
+    </dialog>
+
+    <footer id="site-footer"></footer>
+
+</body>
+</html>

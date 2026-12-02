@@ -1,0 +1,21 @@
+﻿{
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.tabSize": 4,
+    "editor.wordWrap": "on",
+    "editor.minimap.enabled": false,
+
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1500,
+
+    "liveServer.settings.port": 5500,
+
+    "html.validate.scripts": true,
+    "html.validate.styles": true,
+    "css.validate": true,
+    "javascript.validate.enable": true,
+
+    "prettier.singleQuote": false,
+    "prettier.semi": true,
+    "prettier.printWidth": 100
+}
